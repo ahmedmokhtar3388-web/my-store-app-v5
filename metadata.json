@@ -1,0 +1,6 @@
+{
+  "name": "متحف عظماء مصر | Museum of Egyptian Greats",
+  "description": "An interactive 3D virtual museum celebrating Egypt's iconic ancient builders, pioneering scientists, and literary and artistic legends across four architectural halls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

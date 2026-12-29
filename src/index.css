@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", "Tajawal", sans-serif;
+  --font-body: "Tajawal", "Cairo", sans-serif;
+  --color-obsidian: #0f0e0d;
+  --color-charcoal: #1a1816;
+  --color-limestone: #ebe4d6;
+  --color-gold: #c89f54;
+  --color-gold-bright: #e6c67e;
+  --color-lapis: #1e426e;
+  --color-cyan-science: #38bdf8;
+  --color-amber-art: #d97706;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-body);
+    background-color: #0f0e0d;
+    color: #f5efe4;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom thin scrollbars inside exhibit drawer */
+.museum-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.museum-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.museum-scroll::-webkit-scrollbar-thumb {
+  background: rgba(200, 159, 84, 0.45);
+  border-radius: 999px;
+}
+.museum-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 159, 84, 0.72);
+}
+
+/* Subtle range slider styling */
+input[type="range"].museum-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  outline: none;
+}
+input[type="range"].museum-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e6c67e;
+  border: 2px solid #0f0e0d;
+  cursor: pointer;
+}
+input[type="range"].museum-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e6c67e;
+  border: 2px solid #0f0e0d;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
